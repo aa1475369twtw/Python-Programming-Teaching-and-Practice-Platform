@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-size-xs: 15px;
+  --font-size-sm: 17px;
+  --font-size-base: 19px;
+  --font-size-lg: 21px;
+  --font-size-xl: 23px;
+  --font-size-2xl: 27px;
+  --font-size-3xl: 33px;
+}
+
+/* 額外放大自訂的微型字體類別 */
+.text-\[9px\] {
+  font-size: 12px !important;
+}
+.text-\[10px\] {
+  font-size: 13px !important;
+}
+.text-\[11px\] {
+  font-size: 14px !important;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Python 程式設計教學與練習平台",
+  "description": "一個專為初學者設計的互動式 Python 程式碼學習平台，提供循序漸進的單元教學、線上編輯器、多功能模擬運算，以及智慧 AI 助教的自動批改與引導服務。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
